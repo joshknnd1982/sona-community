@@ -1,5 +1,5 @@
 {
-  "catalogRev": "1cabcba0314035608efdb588ecf55eea65db4101",
+  "catalogRev": "5279305e31caffae9a79f9451681137ac4b49ae6",
   "format": 1,
   "programs": [
     {
@@ -18,6 +18,15 @@
       "homepage": "https://github.com/kc0usm-collab/sona-ai-chats",
       "license": "GPL-3.0-or-later",
       "name": "gemini-chat",
+      "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
+      "source": "https://github.com/kc0usm-collab/sona-ai-chats"
+    },
+    {
+      "about": "Talk with OpenAI's GPT in a window made for screen readers, like Claude Chat. Uses your ChatGPT account, through Sona's Codex",
+      "author": "Brandon",
+      "homepage": "https://github.com/kc0usm-collab/sona-ai-chats",
+      "license": "GPL-3.0-or-later",
+      "name": "gpt-chat",
       "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
     },
