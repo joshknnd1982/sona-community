@@ -1,5 +1,5 @@
 {
-  "catalogRev": "31e9382a4df828ba64aad9dac439fb3aaec38c1e",
+  "catalogRev": "1cabcba0314035608efdb588ecf55eea65db4101",
   "format": 1,
   "programs": [
     {
@@ -11,6 +11,15 @@
       "promoted_to": "team",
       "rev": "a91ee66c8ad9d022343ef134eea7b3ac26a0d9d7",
       "source": "https://github.com/blindgamer/berry-burst-radio"
+    },
+    {
+      "about": "Talk with Google's Gemini in a window made for screen readers, like Claude Chat. Needs a key from Google; a free one will do",
+      "author": "Brandon",
+      "homepage": "https://github.com/kc0usm-collab/sona-ai-chats",
+      "license": "GPL-3.0-or-later",
+      "name": "gemini-chat",
+      "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
+      "source": "https://github.com/kc0usm-collab/sona-ai-chats"
     },
     {
       "about": "Talk with xAI's Grok in a window made for screen readers, like Claude Chat. Needs a key from xAI, with paid credit",
