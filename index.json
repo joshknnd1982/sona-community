@@ -1,5 +1,5 @@
 {
-  "catalogRev": "5279305e31caffae9a79f9451681137ac4b49ae6",
+  "catalogRev": "935d946dd6eca46b94af00b3485058f80a52335e",
   "format": 1,
   "programs": [
     {
@@ -38,6 +38,15 @@
       "name": "grok-chat",
       "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
+    },
+    {
+      "about": "Accessible tests and drills for Sona",
+      "author": "sethmhur",
+      "homepage": "https://github.com/sethmhur/sona-pet",
+      "license": "AGPL-3.0-only",
+      "name": "sona-pet",
+      "rev": "3e64ddea14ea8dbca15cc1dc1e61017069f667fc",
+      "source": "https://github.com/sethmhur/sona-pet"
     }
   ]
 }
