@@ -1,5 +1,5 @@
 {
-  "catalogRev": "935d946dd6eca46b94af00b3485058f80a52335e",
+  "catalogRev": "066ed28ebddf6a0d97acce1d6248535e760f57a3",
   "format": 1,
   "programs": [
     {
@@ -38,6 +38,15 @@
       "name": "grok-chat",
       "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
+    },
+    {
+      "about": "IRC in a window made for screen readers",
+      "author": "sethmhur",
+      "homepage": "https://github.com/sethmhur/sona-irc",
+      "license": "AGPL-3.0-only",
+      "name": "sona-irc",
+      "rev": "fa9a49267662b2114136c589845c9c0a95975a3b",
+      "source": "https://github.com/sethmhur/sona-irc"
     },
     {
       "about": "Accessible tests and drills for Sona",
