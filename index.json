@@ -1,5 +1,5 @@
 {
-  "catalogRev": "e589d24a1a641a3baa0003f68fe22aa3582b6329",
+  "catalogRev": "396caa9fb983b4a1a45f02da5cf5590101e1fd12",
   "format": 1,
   "programs": [
     {
@@ -50,11 +50,11 @@
     },
     {
       "about": "Accessible tests and drills for Sona",
-      "author": "sethmhur",
+      "author": "seth",
       "homepage": "https://github.com/sethmhur/sona-pet",
-      "license": "AGPL-3.0-only",
+      "license": "GPL-3.0-only",
       "name": "sona-pet",
-      "rev": "3e64ddea14ea8dbca15cc1dc1e61017069f667fc",
+      "rev": "bca38e389647d5a6f32486012775f4aa3a6ef43d",
       "source": "https://github.com/sethmhur/sona-pet"
     }
   ]
