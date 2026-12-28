@@ -1,5 +1,5 @@
 {
-  "catalogRev": "396caa9fb983b4a1a45f02da5cf5590101e1fd12",
+  "catalogRev": "44178b3595ddfa74f99c936bac2d5d1d85272120",
   "format": 1,
   "programs": [
     {
@@ -40,7 +40,7 @@
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
     },
     {
-      "about": "Accessible irc lient",
+      "about": "Accessible irc client",
       "author": "seth",
       "homepage": "https://github.com/sethmhur/sona-irc",
       "license": "AGPL-3.0-only",
