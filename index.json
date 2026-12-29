@@ -1,7 +1,16 @@
 {
-  "catalogRev": "3d7a7d537cf1be45dabcf58830aa3e4c00c8fa14",
+  "catalogRev": "c057fe86df5e0b8930fdd49aabc1e977b9e81ae4",
   "format": 1,
   "programs": [
+    {
+      "about": "An audio game about shooting bugs by ear",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/arrow-shooter",
+      "license": "AGPL-3.0-or-later",
+      "name": "arrow-shooter",
+      "rev": "5694d30c9dc79c1fe65e8d68e8c7c3558e90640b",
+      "source": "https://github.com/sona-groop/arrow-shooter"
+    },
     {
       "about": "Internet radio, live radio, and more, with a twist",
       "author": "Jessica Mangan",
@@ -11,6 +20,24 @@
       "promoted_to": "team",
       "rev": "a91ee66c8ad9d022343ef134eea7b3ac26a0d9d7",
       "source": "https://github.com/blindgamer/berry-burst-radio"
+    },
+    {
+      "about": "An accessible frontier role-playing game",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/by-faith-not-by-sight",
+      "license": "AGPL-3.0-or-later",
+      "name": "by-faith-not-by-sight",
+      "rev": "2f0d2bb96d73401408c59b5913306736c56c9b28",
+      "source": "https://github.com/sona-groop/by-faith-not-by-sight"
+    },
+    {
+      "about": "An accessible party board game",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/dice-dash-party",
+      "license": "AGPL-3.0-or-later",
+      "name": "dice-dash-party",
+      "rev": "98c83333f13772c013f8e60e064eaa56663cb9e2",
+      "source": "https://github.com/sona-groop/dice-dash-party"
     },
     {
       "about": "Talk with Google's Gemini in a window made for screen readers, like Claude Chat. Needs a key from Google; a free one will do",
@@ -40,6 +67,24 @@
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
     },
     {
+      "about": "A story adventure with twenty mini games",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/gypsy-princess-rescue",
+      "license": "GPL-3.0-or-later",
+      "name": "gypsy-princess-rescue",
+      "rev": "8a7b5f09fd2e95046914a17a2302694414845bd0",
+      "source": "https://github.com/sona-groop/gypsy-princess-rescue"
+    },
+    {
+      "about": "Track daily health goals and record readings",
+      "author": "Carol Weeks",
+      "homepage": "https://github.com/sona-groop/health-access",
+      "license": "AGPL-3.0-or-later",
+      "name": "health-access",
+      "rev": "12ddac7a26a76044fe0e0d091c3a7781cbbdc4c2",
+      "source": "https://github.com/sona-groop/health-access"
+    },
+    {
       "about": "Accessible window for muse",
       "author": "seth",
       "homepage": "https://github.com/sethmhur/muse-access",
@@ -47,6 +92,69 @@
       "name": "muse-access",
       "rev": "c71faac4f2d7e5c4256b2507bbaeb7209d984b17",
       "source": "https://github.com/sethmhur/muse-access"
+    },
+    {
+      "about": "An accessible deduction board game",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/museum-mystery",
+      "license": "AGPL-3.0-or-later",
+      "name": "museum-mystery",
+      "rev": "0de4d32a536b3025f81a631c8621152ebcbffa0b",
+      "source": "https://github.com/sona-groop/museum-mystery"
+    },
+    {
+      "about": "An accessible fantasy story with baking, music and mini games",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/pink-rainbows-fantasy",
+      "license": "GPL-3.0-or-later",
+      "name": "pink-rainbows-fantasy",
+      "rev": "17dce692cd2ba8d80c88a6f6391be6862c9c4fd6",
+      "source": "https://github.com/sona-groop/pink-rainbows-fantasy"
+    },
+    {
+      "about": "Eight games for all ages in one window, Memory Match and dessert decorating among them",
+      "author": "Carol Weeks",
+      "homepage": "https://github.com/sona-groop/purple-desserts",
+      "license": "AGPL-3.0-or-later",
+      "name": "purple-desserts",
+      "rev": "542d24c273ed7030555dad5c639e15782dda5cd8",
+      "source": "https://github.com/sona-groop/purple-desserts"
+    },
+    {
+      "about": "Five accessible arcade and adventure games",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-arcade",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-arcade",
+      "rev": "76f405377deff99aa9bd05438d944846377b2b46",
+      "source": "https://github.com/sona-groop/sona-arcade"
+    },
+    {
+      "about": "Ten learning apps and five hundred quiz questions",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-education-2",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-education-2",
+      "rev": "c6f3a9b2f3b11a3df596f39e3d47128289eec5da",
+      "source": "https://github.com/sona-groop/sona-education-2"
+    },
+    {
+      "about": "ACT and SAT practice",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-education-3",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-education-3",
+      "rev": "6f278c89d95d6665935454e86fba8d41bd847058",
+      "source": "https://github.com/sona-groop/sona-education-3"
+    },
+    {
+      "about": "Accessible learning games and exercises",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-education",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-education",
+      "rev": "e54262dea9c7a2c24146f177be7e414f0b3ea4f0",
+      "source": "https://github.com/sona-groop/sona-education"
     },
     {
       "about": "Accessible irc client",
@@ -58,6 +166,33 @@
       "source": "https://github.com/sethmhur/sona-irc"
     },
     {
+      "about": "Practice letters, numbers and shapes",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-kids-education",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-kids-education",
+      "rev": "7c1743bcb8d894088a72e2b49a0c10aebe6fdf7c",
+      "source": "https://github.com/sona-groop/sona-kids-education"
+    },
+    {
+      "about": "Children's books with narration and reading quizzes",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-kids-storybook",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-kids-storybook",
+      "rev": "6c7823aa4f64d5472a56057b5b9cf1ec79a05b44",
+      "source": "https://github.com/sona-groop/sona-kids-storybook"
+    },
+    {
+      "about": "A guide to children's TV shows with quizzes and links",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-kids-tv",
+      "license": "AGPL-3.0-or-later",
+      "name": "sona-kids-tv",
+      "rev": "61ba2252c89b1eb1e9635712acfdc24ef6537c2f",
+      "source": "https://github.com/sona-groop/sona-kids-tv"
+    },
+    {
       "about": "Accessible tests and drills for Sona",
       "author": "seth",
       "homepage": "https://github.com/sethmhur/sona-pet",
@@ -65,6 +200,78 @@
       "name": "sona-pet",
       "rev": "bca38e389647d5a6f32486012775f4aa3a6ef43d",
       "source": "https://github.com/sethmhur/sona-pet"
+    },
+    {
+      "about": "A music trivia game",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/sona-quiz",
+      "license": "GPL-3.0-or-later",
+      "name": "sona-quiz",
+      "rev": "0b0da1ce17fcd56058599008bcc73edc3bdde179",
+      "source": "https://github.com/sona-groop/sona-quiz"
+    },
+    {
+      "about": "An accessible spelling and word practice app",
+      "author": "Carol Weeks",
+      "homepage": "https://github.com/sona-groop/spell-buddy",
+      "license": "AGPL-3.0-or-later",
+      "name": "spell-buddy",
+      "rev": "40aaab60265f0b7279aea2f7bb271fbcdc806ef9",
+      "source": "https://github.com/sona-groop/spell-buddy"
+    },
+    {
+      "about": "Story Shelf: write, read aloud and publish stories, poems and novels",
+      "author": "Carol Weeks",
+      "homepage": "https://github.com/sona-groop/storyshelf",
+      "license": "AGPL-3.0-only",
+      "name": "storyshelf",
+      "rev": "02722657dfce9671fc954ac1051ba954a71521ea",
+      "source": "https://github.com/sona-groop/storyshelf"
+    },
+    {
+      "about": "An accessible hero adventure with twenty-five mini games",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/thunder-ridge-heroes",
+      "license": "GPL-3.0-or-later",
+      "name": "thunder-ridge-heroes",
+      "rev": "db293777abd204d5844da911b2bd1a20651c2515",
+      "source": "https://github.com/sona-groop/thunder-ridge-heroes"
+    },
+    {
+      "about": "A Bible reader with devotionals, quizzes and a dictionary",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/time-for-gold-bible",
+      "license": "AGPL-3.0-or-later",
+      "name": "time-for-gold-bible",
+      "rev": "bf28bf3225c58269a13f16839fc2f1a96ffcc36a",
+      "source": "https://github.com/sona-groop/time-for-gold-bible"
+    },
+    {
+      "about": "An accessible climbing game",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/treetop-scramble",
+      "license": "AGPL-3.0-or-later",
+      "name": "treetop-scramble",
+      "rev": "22b3c2f7736a26bd01f8c2a9edffd17cd2e90d72",
+      "source": "https://github.com/sona-groop/treetop-scramble"
+    },
+    {
+      "about": "Find and change the firmware settings your computer exposes",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/uefi-settings",
+      "license": "AGPL-3.0-or-later",
+      "name": "uefi-settings",
+      "rev": "ba57b6ce583f02a856d4234c5b7a9cd7758a15e0",
+      "source": "https://github.com/sona-groop/uefi-settings"
+    },
+    {
+      "about": "Write an image to a USB drive or restore its factory layout",
+      "author": "Carol Weeks and Josh",
+      "homepage": "https://github.com/sona-groop/usb-utility",
+      "license": "AGPL-3.0-or-later",
+      "name": "usb-utility",
+      "rev": "85922c673f2677d9d546a73af78f2162df3b26f5",
+      "source": "https://github.com/sona-groop/usb-utility"
     }
   ]
 }
