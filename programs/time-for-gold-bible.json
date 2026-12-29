@@ -1,0 +1,17 @@
+{
+  "name": "time-for-gold-bible",
+  "about": "A Bible reader with devotionals, quizzes and a dictionary",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/time-for-gold-bible",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "time-for-gold-bible",
+    "rev": "bf28bf3225c58269a13f16839fc2f1a96ffcc36a",
+    "hash": "sha256-NYSzHJkWEFdnxUlgbhlU6vAbSzJ0m3mq/auqfOI0poU="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

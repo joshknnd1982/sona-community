@@ -1,0 +1,18 @@
+{
+  "name": "health-access",
+  "about": "Track daily health goals and record readings",
+  "author": "Carol Weeks",
+  "homepage": "https://github.com/sona-groop/health-access",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "health-access",
+    "rev": "12ddac7a26a76044fe0e0d091c3a7781cbbdc4c2",
+    "hash": "sha256-ihoxGswUFTW26IBfEe2N+Gh2RY6KUbcmM/QrCoeZ4/k="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "default.nix"
+  }
+}

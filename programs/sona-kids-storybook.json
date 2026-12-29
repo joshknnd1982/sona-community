@@ -1,0 +1,17 @@
+{
+  "name": "sona-kids-storybook",
+  "about": "Children's books with narration and reading quizzes",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-kids-storybook",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-kids-storybook",
+    "rev": "6c7823aa4f64d5472a56057b5b9cf1ec79a05b44",
+    "hash": "sha256-sYeFfiW/icZLGrNF2T7kz+ktklfZORyqSgNrrKN+slU="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

@@ -2,7 +2,7 @@
 #
 # A program file says where the source is (a GitHub repository, an exact
 # commit and the hash of what that commit holds) and how to build it, in
-# one of three ways ("recipe" "kind"):
+# one of four ways ("recipe" "kind"):
 #
 #   flake        the program's own flake.nix; its packages.SYSTEM.PACKAGE
 #                is used, and nothing else from it
@@ -12,11 +12,17 @@
 #                builder with a few settings from the file (python, make,
 #                meson, cmake, go, rust, or script for plain files)
 #
+#   catalog      recipes/NAME.nix here, in this catalog, called with src, the
+#                program's source. Only the maintainers write those, for a
+#                program whose own recipe doesn't work for one person's
+#                programs (no menu entry, or files that clash with another
+#                program's)
+#
 # tools/check-program.py checks every file before it comes in. What is
 # checked again here, so that a file that slipped through can't do more:
 # the source is fetched only by its exact commit and hash; the license
 # must be free; and a program in takedowns.json can't be built at all.
-{ pkgs, programs, takedowns }:
+{ pkgs, programs, recipes, takedowns }:
 
 let
   lib = pkgs.lib;
@@ -117,6 +123,8 @@ let
           lib.addMetaAttrs meta (builtins.getFlake flakeRef).packages.${system}.${r.package or "default"}
         else if r.kind == "package.nix" then
           lib.addMetaAttrs meta (pkgs.callPackage "${root}/${inside (r.file or "package.nix")}" { })
+        else if r.kind == "catalog" then
+          lib.addMetaAttrs meta (pkgs.callPackage (recipes + "/${name}.nix") { src = root; })
         else if r.kind == "builder" then
           builders.${r.builder} or (throw "${name}: unknown builder ${r.builder}")
         else throw "${name}: unknown recipe kind ${r.kind}";

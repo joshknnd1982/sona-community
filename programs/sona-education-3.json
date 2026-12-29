@@ -1,0 +1,17 @@
+{
+  "name": "sona-education-3",
+  "about": "ACT and SAT practice",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-education-3",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-education-3",
+    "rev": "6f278c89d95d6665935454e86fba8d41bd847058",
+    "hash": "sha256-0cfgZ6oIdlB19Ky0PVe9xArcPTknT1PQkK3cXKqzCRQ="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "purple-desserts",
+  "about": "Eight games for all ages in one window, Memory Match and dessert decorating among them",
+  "author": "Carol Weeks",
+  "homepage": "https://github.com/sona-groop/purple-desserts",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "purple-desserts",
+    "rev": "542d24c273ed7030555dad5c639e15782dda5cd8",
+    "hash": "sha256-t11pA3zyW0HKXYg1zBqnQXkIVzESJESL4Fo0/7ImXlU="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "spell-buddy",
+  "about": "An accessible spelling and word practice app",
+  "author": "Carol Weeks",
+  "homepage": "https://github.com/sona-groop/spell-buddy",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "spell-buddy",
+    "rev": "40aaab60265f0b7279aea2f7bb271fbcdc806ef9",
+    "hash": "sha256-QKE4QvKcxx+4O+kkCdSk1k4CSOvzm8MpCzIQZrKn1Rk="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "default.nix"
+  }
+}

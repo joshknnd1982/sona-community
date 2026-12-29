@@ -1,0 +1,18 @@
+{
+  "name": "by-faith-not-by-sight",
+  "about": "An accessible frontier role-playing game",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/by-faith-not-by-sight",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "by-faith-not-by-sight",
+    "rev": "2f0d2bb96d73401408c59b5913306736c56c9b28",
+    "hash": "sha256-+CHbn1xm3MGoIIgpjMRzkaBPn8iqCc94r9a21owsnog="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "default.nix"
+  }
+}

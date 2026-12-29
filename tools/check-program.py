@@ -60,6 +60,7 @@ BUILDERS = {"python", "make", "meson", "cmake", "go", "rust", "script"}
 RECIPE_KEYS = {
     "flake": {"kind", "package"},
     "package.nix": {"kind", "file"},
+    "catalog": {"kind"},
     "builder": {"kind", "builder", "version", "mainProgram", "buildInputs",
                 "nativeBuildInputs", "pythonDependencies", "buildSystem",
                 "vendorHash", "cargoHash", "install", "runtimeInputs"},
@@ -190,7 +191,7 @@ def check_contents(p, file_name):
         good = False
     r = p["recipe"]
     if not isinstance(r, dict) or r.get("kind") not in RECIPE_KEYS:
-        problem('recipe kind: "flake", "package.nix" or "builder".')
+        problem('recipe kind: "flake", "package.nix", "builder" or "catalog".')
         return False
     extra = set(r) - RECIPE_KEYS[r["kind"]]
     if extra:
@@ -304,10 +305,14 @@ def check_reachable(p):
     problem(f"The commit is not on the repository's {branch} branch or a tag of it.")
 
 
-def check_recipe_files(p, root):
+def check_recipe_files(p, root, catalog):
     """Look through the program's Nix files for what a plain package never
     needs."""
     r = p["recipe"]
+    if r["kind"] == "catalog" and not os.path.exists(os.path.join(catalog, "recipes", p["name"] + ".nix")):
+        problem(f"The recipe says catalog, but there is no recipes/{p['name']}.nix in Sona Community. "
+                "Only the maintainers write those.")
+        return
     if r["kind"] == "flake" and not os.path.exists(os.path.join(root, "flake.nix")):
         problem("The recipe says flake, but there is no flake.nix in the source.")
         return
@@ -345,6 +350,7 @@ def check_build(p, file_path, catalog):
     try:
         for f in ("flake.nix", "flake.lock", "build.nix", "takedowns.json"):
             shutil.copy(os.path.join(catalog, f), work)
+        shutil.copytree(os.path.join(catalog, "recipes"), os.path.join(work, "recipes"))
         os.mkdir(os.path.join(work, "programs"))
         shutil.copy(file_path, os.path.join(work, "programs", p["name"] + ".json"))
         out = run(["nix", "build", "--no-link", "--print-out-paths", "-L",
@@ -419,7 +425,7 @@ def check_file(file_path, catalog, offline, before=None, pull_request=False):
     if root is None:
         return
     check_reachable(p)
-    check_recipe_files(p, root)
+    check_recipe_files(p, root, catalog)
     if problems:
         return
     paths = check_build(p, file_path, catalog)

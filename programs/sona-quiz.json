@@ -1,0 +1,18 @@
+{
+  "name": "sona-quiz",
+  "about": "A music trivia game",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-quiz",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-quiz",
+    "rev": "0b0da1ce17fcd56058599008bcc73edc3bdde179",
+    "hash": "sha256-Ba0ML6P+Y3GY3cjpm0sqY4sRVThI+/IQ9qyIp9FFDk4="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "default.nix"
+  }
+}

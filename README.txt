@@ -99,6 +99,9 @@ The parts:
   needed), and for script: install, like
   { "bin/hello-sona": "hello-sona.sh" }, and runtimeInputs (nixpkgs
   programs it runs).
+  A program that has { "kind": "catalog" } is built with a recipe that the
+  maintainers keep here, in recipes/NAME.nix. Leave that part as it is
+  when you update such a program.
 
 Then fork this repository, add the file, and open a pull request. One
 pull request adds or changes exactly one file in programs, and nothing
@@ -175,6 +178,13 @@ anything outside programs/.
   its id in Sona differs from its name). Sona Manager then prefers Sona's
   own one, and offers everyone who has the community copy to switch.
   Pull requests from contributors can't set these.
+- Recipes in this repository: recipes/NAME.nix, for a program with
+  "recipe": { "kind": "catalog" }. They are for programs whose own recipe
+  doesn't do for one person's programs: no menu entry, or a file that
+  another program has at the same place (Nix then refuses to install the
+  second one). Each is called like a package.nix, with src, the program's
+  source. When the program's own recipe is mended, change the entry back to
+  package.nix and take the recipe out here.
 - Anything else (build.nix, the checks, removing a program, moving one
   to another repository) is done by a maintainer, by hand. Pull requests
   that change more than one program file are never merged by themselves.

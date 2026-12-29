@@ -1,0 +1,18 @@
+{
+  "name": "uefi-settings",
+  "about": "Find and change the firmware settings your computer exposes",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/uefi-settings",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "uefi-settings",
+    "rev": "ba57b6ce583f02a856d4234c5b7a9cd7758a15e0",
+    "hash": "sha256-m7yqk6k/T4+xxD3FEPn5EVvd9MAmMGV51vwIXRw7Lwg="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "default.nix"
+  }
+}

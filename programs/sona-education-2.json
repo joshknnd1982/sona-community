@@ -1,0 +1,17 @@
+{
+  "name": "sona-education-2",
+  "about": "Ten learning apps and five hundred quiz questions",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-education-2",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-education-2",
+    "rev": "c6f3a9b2f3b11a3df596f39e3d47128289eec5da",
+    "hash": "sha256-aacdaGezEZU68B3VvstGivqDJEBPLbUy+495ZyX2tbk="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

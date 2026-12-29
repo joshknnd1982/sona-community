@@ -1,0 +1,17 @@
+{
+  "name": "storyshelf",
+  "about": "Story Shelf: write, read aloud and publish stories, poems and novels",
+  "author": "Carol Weeks",
+  "homepage": "https://github.com/sona-groop/storyshelf",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "storyshelf",
+    "rev": "02722657dfce9671fc954ac1051ba954a71521ea",
+    "hash": "sha256-Ma8G0MtGhCRwpG9EXYva53vlA05mmlSngPa/G93Om8A="
+  },
+  "license": "AGPL-3.0-only",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

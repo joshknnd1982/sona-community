@@ -1,0 +1,17 @@
+{
+  "name": "pink-rainbows-fantasy",
+  "about": "An accessible fantasy story with baking, music and mini games",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/pink-rainbows-fantasy",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "pink-rainbows-fantasy",
+    "rev": "17dce692cd2ba8d80c88a6f6391be6862c9c4fd6",
+    "hash": "sha256-ISfWcdSNCwqtvmtVnIXkiWPNcpFeebNA2xlMklJxgdE="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

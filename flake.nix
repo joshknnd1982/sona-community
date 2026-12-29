@@ -20,6 +20,7 @@
       packages = forAll (pkgs: import ./build.nix {
         inherit pkgs;
         programs = ./programs;
+        recipes = ./recipes;
         takedowns = ./takedowns.json;
       });
     };
