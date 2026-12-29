@@ -1,0 +1,17 @@
+{
+  "name": "sona-arcade",
+  "about": "Five accessible arcade and adventure games",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-arcade",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-arcade",
+    "rev": "76f405377deff99aa9bd05438d944846377b2b46",
+    "hash": "sha256-JAN2Q6ZQNZJxseIgLoSuRaL4khlGEeacGPEsq4Gj4do="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

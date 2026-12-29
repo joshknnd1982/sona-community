@@ -1,0 +1,17 @@
+{
+  "name": "treetop-scramble",
+  "about": "An accessible climbing game",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/treetop-scramble",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "treetop-scramble",
+    "rev": "22b3c2f7736a26bd01f8c2a9edffd17cd2e90d72",
+    "hash": "sha256-FrVqdFMDBazp1BJ8tZfEI0X8Da4OKqk3eKPieFgI8TI="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sona-kids-tv",
+  "about": "A guide to children's TV shows with quizzes and links",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-kids-tv",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-kids-tv",
+    "rev": "61ba2252c89b1eb1e9635712acfdc24ef6537c2f",
+    "hash": "sha256-vZwdlWK7MT1Y6SyzEzvk7ZYlmaRBBiidvo8PqkP65DY="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "museum-mystery",
+  "about": "An accessible deduction board game",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/museum-mystery",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "museum-mystery",
+    "rev": "0de4d32a536b3025f81a631c8621152ebcbffa0b",
+    "hash": "sha256-QMpsvPUT1shL817scZmk0eRl+rNv7GJ04pBsMfc1Arc="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dice-dash-party",
+  "about": "An accessible party board game",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/dice-dash-party",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "dice-dash-party",
+    "rev": "98c83333f13772c013f8e60e064eaa56663cb9e2",
+    "hash": "sha256-ow5yr6G8pd6wIAcB2vkFkcS0iOeDG53YG3Lo0WPGrQs="
+  },
+  "license": "AGPL-3.0-or-later",
+  "recipe": {
+    "kind": "catalog"
+  }
+}

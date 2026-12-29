@@ -1,0 +1,17 @@
+{
+  "name": "sona-kids-education",
+  "about": "Practice letters, numbers and shapes",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-kids-education",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-kids-education",
+    "rev": "7c1743bcb8d894088a72e2b49a0c10aebe6fdf7c",
+    "hash": "sha256-ESn1lHHrl2vcvpyLC1FqMtCwFPxoODuyGi9Conk3h8k="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

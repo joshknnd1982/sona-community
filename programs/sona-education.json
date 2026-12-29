@@ -1,0 +1,17 @@
+{
+  "name": "sona-education",
+  "about": "Accessible learning games and exercises",
+  "author": "Carol Weeks and Josh",
+  "homepage": "https://github.com/sona-groop/sona-education",
+  "source": {
+    "type": "github",
+    "owner": "sona-groop",
+    "repo": "sona-education",
+    "rev": "e54262dea9c7a2c24146f177be7e414f0b3ea4f0",
+    "hash": "sha256-pW08GdwxlU/1KWlXrZ4i6S8diBL8c403M+Z5N0pH4gc="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}

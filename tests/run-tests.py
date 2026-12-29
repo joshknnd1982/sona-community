@@ -34,6 +34,7 @@ BAD = {
     "unknown-part.json": (False, "Parts that are not known: postInstall"),
     "escaping-path.json": (False, "recipe install"),
     "no-such-commit.json": (True, "Couldn't fetch"),
+    "no-recipe-here.json": (True, "there is no recipes/no-recipe-here.nix"),
 }
 
 failures = []
@@ -81,6 +82,7 @@ try:
     os.mkdir(repo)
     for f in ("flake.nix", "flake.lock", "build.nix", "takedowns.json"):
         shutil.copy(os.path.join(HERE, f), repo)
+    shutil.copytree(os.path.join(HERE, "recipes"), os.path.join(repo, "recipes"))
     os.mkdir(os.path.join(repo, "programs"))
     shutil.copy(os.path.join(HERE, "tests", "good", "hello-sona.json"),
                 os.path.join(repo, "programs", "hello-sona.json"))
