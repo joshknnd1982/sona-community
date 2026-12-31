@@ -1,5 +1,5 @@
 {
-  "catalogRev": "9c19cba9e64a40b7e8cae01f9211f50268be0ee5",
+  "catalogRev": "92ffb49c51cac701b06f33ace5e41e1cd73459d8",
   "format": 1,
   "programs": [
     {
@@ -263,6 +263,15 @@
       "name": "time-for-gold-bible",
       "rev": "bf28bf3225c58269a13f16839fc2f1a96ffcc36a",
       "source": "https://github.com/sona-groop/time-for-gold-bible"
+    },
+    {
+      "about": "toggleX for Linda: settings by two keys, and saved voices to switch between. After installing, run Add toggleX to Linda from the menu",
+      "author": "Tyler Spivey, Erion and Josh Kennedy",
+      "homepage": "https://github.com/joshknnd1982/toggleX",
+      "license": "GPL-2.0-only",
+      "name": "togglex",
+      "rev": "c9ae9a0a64955a4606a358e6a455d6903ab61f2c",
+      "source": "https://github.com/joshknnd1982/toggleX"
     },
     {
       "about": "An accessible climbing game",
