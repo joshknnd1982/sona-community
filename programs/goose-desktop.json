@@ -1,0 +1,17 @@
+{
+  "name": "goose-desktop",
+  "about": "Goose, an AI agent that works on your computer: a desktop app for screen readers, and the goose command",
+  "author": "AAIF and goose contributors; accessible version by joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/goose",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "goose",
+    "rev": "b4b59df3da71d7e7144676242a2ee974d396e16b",
+    "hash": "sha256-6q/OcGBVl6Q3qfFbFb6LfG2QV7gorsnT0axEl/RfAqU="
+  },
+  "license": "Apache-2.0",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
