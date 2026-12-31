@@ -1,0 +1,17 @@
+{
+  "name": "togglex",
+  "about": "toggleX for Linda: settings by two keys, and saved voices to switch between. After installing, run Add toggleX to Linda from the menu",
+  "author": "Tyler Spivey, Erion and Josh Kennedy",
+  "homepage": "https://github.com/joshknnd1982/toggleX",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "toggleX",
+    "rev": "c9ae9a0a64955a4606a358e6a455d6903ab61f2c",
+    "hash": "sha256-wvHDDxYnqlMBIkE+M0lYDKKokYYDPN/d849outw2f/U="
+  },
+  "license": "GPL-2.0-only",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
