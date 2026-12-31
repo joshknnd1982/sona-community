@@ -1,5 +1,5 @@
 {
-  "catalogRev": "42c5565aec72de39d66111e1a3161e63a2364072",
+  "catalogRev": "9c19cba9e64a40b7e8cae01f9211f50268be0ee5",
   "format": 1,
   "programs": [
     {
@@ -56,6 +56,15 @@
       "name": "gemini-chat",
       "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
       "source": "https://github.com/kc0usm-collab/sona-ai-chats"
+    },
+    {
+      "about": "Goose, an AI agent that works on your computer: a desktop app for screen readers, and the goose command",
+      "author": "AAIF and goose contributors; accessible version by joshknnd1982",
+      "homepage": "https://github.com/joshknnd1982/goose",
+      "license": "Apache-2.0",
+      "name": "goose-desktop",
+      "rev": "b4b59df3da71d7e7144676242a2ee974d396e16b",
+      "source": "https://github.com/joshknnd1982/goose"
     },
     {
       "about": "Talk with OpenAI's GPT in a window made for screen readers, like Claude Chat. Uses your ChatGPT account, through Sona's Codex",
