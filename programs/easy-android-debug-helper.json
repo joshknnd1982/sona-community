@@ -1,0 +1,17 @@
+{
+  "name": "easy-android-debug-helper",
+  "about": "Set up, control and repair Android phones and tablets from the PC, for blind people first",
+  "author": "joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/easy-android-debug-helper",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "easy-android-debug-helper",
+    "rev": "0e5082756dea2e27a844c656d7cc094e970541a2",
+    "hash": "sha256-QvwPm3rh1hB2TlcBKrCeDhbdtf0F3Stx7TXylUdH0As="
+  },
+  "license": "MIT",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
