@@ -1,5 +1,5 @@
 {
-  "catalogRev": "c8dd63dd73714ce80cf88d5bbbdc25c85d884c7e",
+  "catalogRev": "42c5565aec72de39d66111e1a3161e63a2364072",
   "format": 1,
   "programs": [
     {
@@ -38,6 +38,15 @@
       "name": "dice-dash-party",
       "rev": "98c83333f13772c013f8e60e064eaa56663cb9e2",
       "source": "https://github.com/sona-groop/dice-dash-party"
+    },
+    {
+      "about": "Set up, control and repair Android phones and tablets from the PC, for blind people first",
+      "author": "joshknnd1982",
+      "homepage": "https://github.com/joshknnd1982/easy-android-debug-helper",
+      "license": "MIT",
+      "name": "easy-android-debug-helper",
+      "rev": "0e5082756dea2e27a844c656d7cc094e970541a2",
+      "source": "https://github.com/joshknnd1982/easy-android-debug-helper"
     },
     {
       "about": "Talk with Google's Gemini in a window made for screen readers, like Claude Chat. Needs a key from Google; a free one will do",
