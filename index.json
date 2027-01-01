@@ -1,5 +1,5 @@
 {
-  "catalogRev": "9cbd9759dcd1ac17e588d360aa201b8aca5ad1dc",
+  "catalogRev": "c5a884e8835eadc4578d95f16949ca2cde8fc82d",
   "format": 1,
   "programs": [
     {
@@ -101,6 +101,15 @@
       "name": "health-access",
       "rev": "12ddac7a26a76044fe0e0d091c3a7781cbbdc4c2",
       "source": "https://github.com/sona-groop/health-access"
+    },
+    {
+      "about": "JAWS Migration Assistant for Linda: brings JAWS settings, voices and keystrokes over from Windows, and JAWS's own commands",
+      "author": "Josh Kennedy (joshknnd1982)",
+      "homepage": "https://github.com/joshknnd1982/jawsMigrator",
+      "license": "MIT",
+      "name": "jawsmigrator",
+      "rev": "dbf34d44579013d7c448380ab64a83deeeb072f5",
+      "source": "https://github.com/joshknnd1982/jawsMigrator"
     },
     {
       "about": "Accessible window for muse",
