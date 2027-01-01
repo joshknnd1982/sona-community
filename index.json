@@ -1,5 +1,5 @@
 {
-  "catalogRev": "c62a857047a145b7c1d7fdd243201941887ab90b",
+  "catalogRev": "986e1ed03fd3d41ca6eb45a2b6eee0684d75f39e",
   "format": 1,
   "programs": [
     {
@@ -261,7 +261,7 @@
       "homepage": "https://github.com/joshknnd1982/Speakalive",
       "license": "MIT",
       "name": "speakalive",
-      "rev": "1e7bc353dc28b5c5e7f00728032abbf086050326",
+      "rev": "e11579e7255c587057268e9ff640f6367e3bed5a",
       "source": "https://github.com/joshknnd1982/Speakalive"
     },
     {
