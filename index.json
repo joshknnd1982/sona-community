@@ -1,5 +1,5 @@
 {
-  "catalogRev": "c5a884e8835eadc4578d95f16949ca2cde8fc82d",
+  "catalogRev": "d3e00f716a40339b3def4a92ae7460574125f83f",
   "format": 1,
   "programs": [
     {
@@ -29,6 +29,15 @@
       "name": "by-faith-not-by-sight",
       "rev": "2f0d2bb96d73401408c59b5913306736c56c9b28",
       "source": "https://github.com/sona-groop/by-faith-not-by-sight"
+    },
+    {
+      "about": "ClassicSpeech for Linda: choose what she says and how, with voice profiles and sound schemes. Then run Add ClassicSpeech to Linda from the menu",
+      "author": "Tim and Calli; this version and its port to Linda by joshknnd1982",
+      "homepage": "https://github.com/joshknnd1982/classicspeech-nvda",
+      "license": "GPL-2.0-or-later",
+      "name": "classicspeech",
+      "rev": "b41b5c20fc09a2dfbe8d26052210388223663232",
+      "source": "https://github.com/joshknnd1982/classicspeech-nvda"
     },
     {
       "about": "An accessible party board game",
