@@ -7,8 +7,8 @@
     "type": "github",
     "owner": "joshknnd1982",
     "repo": "easy-android-debug-helper",
-    "rev": "0e5082756dea2e27a844c656d7cc094e970541a2",
-    "hash": "sha256-QvwPm3rh1hB2TlcBKrCeDhbdtf0F3Stx7TXylUdH0As="
+    "rev": "fc30b90220a6c0da905dc293df22456cb3a421d8",
+    "hash": "sha256-CN77T5cZYvrAGrR7LgaYr4hcsLW/ghmwUqTE8oH3Asg="
   },
   "license": "MIT",
   "recipe": {
