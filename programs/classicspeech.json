@@ -1,0 +1,17 @@
+{
+  "name": "classicspeech",
+  "about": "ClassicSpeech for Linda: choose what she says and how, with voice profiles and sound schemes. Then run Add ClassicSpeech to Linda from the menu",
+  "author": "Tim and Calli; this version and its port to Linda by joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/classicspeech-nvda",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "classicspeech-nvda",
+    "rev": "b41b5c20fc09a2dfbe8d26052210388223663232",
+    "hash": "sha256-G5kNziz7RiQunyRWFbZ+YTqgI+idN2HsmTRJU1clHd4="
+  },
+  "license": "GPL-2.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
