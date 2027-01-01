@@ -1,0 +1,17 @@
+{
+  "name": "speakalive",
+  "about": "Type or paste text and hear it with any voice of the system, or save it as WAV or MP3. A revival of Speakonia",
+  "author": "Seedy (Seediffusion); Linux version by joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/Speakalive",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "Speakalive",
+    "rev": "1e7bc353dc28b5c5e7f00728032abbf086050326",
+    "hash": "sha256-7jKr3NRcERjfjCxU0yxublr0LIX2/NQ07gZNMkSKtFQ="
+  },
+  "license": "MIT",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
