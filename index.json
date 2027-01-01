@@ -1,5 +1,5 @@
 {
-  "catalogRev": "31d776361575df628abf203b4224076ccb0b43f3",
+  "catalogRev": "4ac42517ab099b4ba18c7e481653194d2e942130",
   "format": 1,
   "programs": [
     {
@@ -36,7 +36,7 @@
       "homepage": "https://github.com/joshknnd1982/classicspeech-nvda",
       "license": "GPL-2.0-or-later",
       "name": "classicspeech",
-      "rev": "b41b5c20fc09a2dfbe8d26052210388223663232",
+      "rev": "d8ab05cebbbe27eec41d370184297780a3837e46",
       "source": "https://github.com/joshknnd1982/classicspeech-nvda"
     },
     {
