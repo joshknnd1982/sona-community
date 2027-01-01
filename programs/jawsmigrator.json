@@ -1,0 +1,17 @@
+{
+  "name": "jawsmigrator",
+  "about": "JAWS Migration Assistant for Linda: brings JAWS settings, voices and keystrokes over from Windows, and JAWS's own commands",
+  "author": "Josh Kennedy (joshknnd1982)",
+  "homepage": "https://github.com/joshknnd1982/jawsMigrator",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "jawsMigrator",
+    "rev": "dbf34d44579013d7c448380ab64a83deeeb072f5",
+    "hash": "sha256-b72EVYeTqHnEWbLB/6S8BiwiiK2wdxXyCXLnS9n5s1I="
+  },
+  "license": "MIT",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
