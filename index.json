@@ -1,5 +1,5 @@
 {
-  "catalogRev": "d3e00f716a40339b3def4a92ae7460574125f83f",
+  "catalogRev": "79cc77942d9e977e392db853c5fc476e6b51bb3b",
   "format": 1,
   "programs": [
     {
@@ -335,6 +335,15 @@
       "name": "usb-utility",
       "rev": "85922c673f2677d9d546a73af78f2162df3b26f5",
       "source": "https://github.com/sona-groop/usb-utility"
+    },
+    {
+      "about": "VisionClaw for Linda: does what you ask in plain words, with AI on your own computer. Then run VisionClaw for Linda from the menu",
+      "author": "Josh Kennedy (joshknnd1982)",
+      "homepage": "https://github.com/joshknnd1982/visionclaw",
+      "license": "GPL-2.0-or-later",
+      "name": "visionclaw",
+      "rev": "636d6d3051f87fcd7a81666f1c4a50ae1227f9e4",
+      "source": "https://github.com/joshknnd1982/visionclaw"
     }
   ]
 }
