@@ -7,8 +7,8 @@
     "type": "github",
     "owner": "joshknnd1982",
     "repo": "visionclaw",
-    "rev": "f3c49c7c69d9bbbf2713ac52049a9233e2efe97d",
-    "hash": "sha256-9KnvxnopdMg9nKbz+jcsRT1Of/AMILZmNoAR61hRryM="
+    "rev": "0ecceb3f072f91541c40737ee45716deb8cbfdc2",
+    "hash": "sha256-g3ECNNn75A3Hpc906uxenKlGkBEHaEXyWRqVnGKglRE="
   },
   "license": "GPL-2.0-or-later",
   "recipe": {
