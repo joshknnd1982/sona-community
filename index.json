@@ -1,5 +1,5 @@
 {
-  "catalogRev": "92ffb49c51cac701b06f33ace5e41e1cd73459d8",
+  "catalogRev": "6823a92b38af334c6827d58c21b9d694bece7bc2",
   "format": 1,
   "programs": [
     {
@@ -227,6 +227,15 @@
       "name": "sona-quiz",
       "rev": "0b0da1ce17fcd56058599008bcc73edc3bdde179",
       "source": "https://github.com/sona-groop/sona-quiz"
+    },
+    {
+      "about": "Type or paste text and hear it with any voice of the system, or save it as WAV or MP3. A revival of Speakonia",
+      "author": "Seedy (Seediffusion); Linux version by joshknnd1982",
+      "homepage": "https://github.com/joshknnd1982/Speakalive",
+      "license": "MIT",
+      "name": "speakalive",
+      "rev": "1e7bc353dc28b5c5e7f00728032abbf086050326",
+      "source": "https://github.com/joshknnd1982/Speakalive"
     },
     {
       "about": "An accessible spelling and word practice app",
