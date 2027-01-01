@@ -1,0 +1,17 @@
+{
+  "name": "numpad-nav-mode",
+  "about": "Numpad Nav Mode for Linda: the numpad as Home, End, Page Up, Page Down and arrows. Then run Add Numpad Nav Mode to Linda from the menu",
+  "author": "Luke Davis and Joseph Lee; brought to Linda by joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/numpadNavMode",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "numpadNavMode",
+    "rev": "e07f93cb9ef28e8b77394408166ac244c37a2901",
+    "hash": "sha256-Fp/T/yiRA/guPxC56ztbcTynGzHI8+rrxKEm16ZjwrA="
+  },
+  "license": "GPL-2.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
