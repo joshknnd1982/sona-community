@@ -1,0 +1,17 @@
+{
+  "name": "visionclaw",
+  "about": "VisionClaw for Linda: does what you ask in plain words, with AI on your own computer. Then run VisionClaw for Linda from the menu",
+  "author": "Josh Kennedy (joshknnd1982)",
+  "homepage": "https://github.com/joshknnd1982/visionclaw",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "visionclaw",
+    "rev": "636d6d3051f87fcd7a81666f1c4a50ae1227f9e4",
+    "hash": "sha256-wHSQyOnRNKYIc7FJDr+5luYCCY0gQfjgMHTtYHGyieQ="
+  },
+  "license": "GPL-2.0-or-later",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
