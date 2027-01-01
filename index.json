@@ -1,5 +1,5 @@
 {
-  "catalogRev": "79cc77942d9e977e392db853c5fc476e6b51bb3b",
+  "catalogRev": "1c44a8653833004f4f45183b25588ea653a5c7b3",
   "format": 1,
   "programs": [
     {
@@ -342,7 +342,7 @@
       "homepage": "https://github.com/joshknnd1982/visionclaw",
       "license": "GPL-2.0-or-later",
       "name": "visionclaw",
-      "rev": "636d6d3051f87fcd7a81666f1c4a50ae1227f9e4",
+      "rev": "f3c49c7c69d9bbbf2713ac52049a9233e2efe97d",
       "source": "https://github.com/joshknnd1982/visionclaw"
     }
   ]
