@@ -1,5 +1,5 @@
 {
-  "catalogRev": "4ac42517ab099b4ba18c7e481653194d2e942130",
+  "catalogRev": "583cdef98a461887f8572fac89d19e3867e1f90e",
   "format": 1,
   "programs": [
     {
@@ -117,7 +117,7 @@
       "homepage": "https://github.com/joshknnd1982/jawsMigrator",
       "license": "MIT",
       "name": "jawsmigrator",
-      "rev": "dbf34d44579013d7c448380ab64a83deeeb072f5",
+      "rev": "0cb5a324da2f43c8aac46ee9431a451651e5434b",
       "source": "https://github.com/joshknnd1982/jawsMigrator"
     },
     {
