@@ -1,5 +1,5 @@
 {
-  "catalogRev": "986e1ed03fd3d41ca6eb45a2b6eee0684d75f39e",
+  "catalogRev": "31d776361575df628abf203b4224076ccb0b43f3",
   "format": 1,
   "programs": [
     {
@@ -54,7 +54,7 @@
       "homepage": "https://github.com/joshknnd1982/easy-android-debug-helper",
       "license": "MIT",
       "name": "easy-android-debug-helper",
-      "rev": "0e5082756dea2e27a844c656d7cc094e970541a2",
+      "rev": "fc30b90220a6c0da905dc293df22456cb3a421d8",
       "source": "https://github.com/joshknnd1982/easy-android-debug-helper"
     },
     {
