@@ -1,5 +1,5 @@
 {
-  "catalogRev": "6823a92b38af334c6827d58c21b9d694bece7bc2",
+  "catalogRev": "9cbd9759dcd1ac17e588d360aa201b8aca5ad1dc",
   "format": 1,
   "programs": [
     {
@@ -119,6 +119,15 @@
       "name": "museum-mystery",
       "rev": "0de4d32a536b3025f81a631c8621152ebcbffa0b",
       "source": "https://github.com/sona-groop/museum-mystery"
+    },
+    {
+      "about": "Numpad Nav Mode for Linda: the numpad as Home, End, Page Up, Page Down and arrows. Then run Add Numpad Nav Mode to Linda from the menu",
+      "author": "Luke Davis and Joseph Lee; brought to Linda by joshknnd1982",
+      "homepage": "https://github.com/joshknnd1982/numpadNavMode",
+      "license": "GPL-2.0-or-later",
+      "name": "numpad-nav-mode",
+      "rev": "e07f93cb9ef28e8b77394408166ac244c37a2901",
+      "source": "https://github.com/joshknnd1982/numpadNavMode"
     },
     {
       "about": "An accessible fantasy story with baking, music and mini games",
