@@ -7,8 +7,8 @@
     "type": "github",
     "owner": "joshknnd1982",
     "repo": "classicspeech-nvda",
-    "rev": "3efeb93cdc2eef4dd2717e7386503afff1a233f2",
-    "hash": "sha256-7pFRoZl/CcVm1qnusHiw+48LQhq/aHUupIgLoKPJYYU="
+    "rev": "b27120016bd39adc472a394d0bc4e90143e1ccac",
+    "hash": "sha256-wKfP44TLaZ1EbEfry2NSCBJllrk/n++AzRfLYE3jO5U="
   },
   "license": "GPL-2.0-or-later",
   "recipe": {
