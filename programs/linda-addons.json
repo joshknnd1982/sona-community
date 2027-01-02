@@ -1,0 +1,17 @@
+{
+  "name": "linda-addons",
+  "about": "56 add-ons from NVDA's store, ready for Linda. Then run Add-ons for Linda from the menu, and choose the ones you want",
+  "author": "The authors of the 56 add-ons, named in ADD-ONS.md; brought to Linda by joshknnd1982",
+  "homepage": "https://github.com/joshknnd1982/linda-addons",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "linda-addons",
+    "rev": "a49ff76ef3c7253f6413525d606def2c11087c3d",
+    "hash": "sha256-p2C+U9CvT94YbYgi6QTJJK7TFcf64RdGMXLnSZh6JLk="
+  },
+  "license": "GPL-2.0-only",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
