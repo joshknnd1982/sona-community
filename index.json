@@ -1,5 +1,5 @@
 {
-  "catalogRev": "4b845486dda241bf614839f9e36d23cc7cc2f7d0",
+  "catalogRev": "0347a2649affd95b12f627fb03f60fa1cabd9c6c",
   "format": 1,
   "programs": [
     {
@@ -216,7 +216,7 @@
       "homepage": "https://github.com/sethmhur/sona-irc",
       "license": "AGPL-3.0-only",
       "name": "sona-irc",
-      "rev": "2ffe2c680481bbfe97b4d785fefee2d5531b4a89",
+      "rev": "6e4a19fa3d0cf041cdd840a53f4d0854628c6db8",
       "source": "https://github.com/sethmhur/sona-irc"
     },
     {
