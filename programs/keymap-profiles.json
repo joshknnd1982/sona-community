@@ -1,0 +1,17 @@
+{
+  "name": "keymap-profiles",
+  "about": "Add-on for the screen reader Linda: the keys of JAWS, of Orca, or your own, as profiles to switch between",
+  "author": "joshknnd1982 and Claude",
+  "homepage": "https://github.com/joshknnd1982/keymapProfiles",
+  "source": {
+    "type": "github",
+    "owner": "joshknnd1982",
+    "repo": "keymapProfiles",
+    "rev": "899cae189d4be10ba3cf83f93bd302104c0376af",
+    "hash": "sha256-wfkK1JorbmOtI4GKBX/o2oDkYLEBsrRQWFDTjS1MSMs="
+  },
+  "license": "GPL-2.0-only",
+  "recipe": {
+    "kind": "package.nix"
+  }
+}
