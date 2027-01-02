@@ -1,5 +1,5 @@
 {
-  "catalogRev": "0347a2649affd95b12f627fb03f60fa1cabd9c6c",
+  "catalogRev": "2aef6c7de80af4ae7b93d0729061357e40d8cac2",
   "format": 1,
   "programs": [
     {
@@ -119,6 +119,15 @@
       "name": "jawsmigrator",
       "rev": "0cb5a324da2f43c8aac46ee9431a451651e5434b",
       "source": "https://github.com/joshknnd1982/jawsMigrator"
+    },
+    {
+      "about": "Add-on for the screen reader Linda: the keys of JAWS, of Orca, or your own, as profiles to switch between",
+      "author": "joshknnd1982 and Claude",
+      "homepage": "https://github.com/joshknnd1982/keymapProfiles",
+      "license": "GPL-2.0-only",
+      "name": "keymap-profiles",
+      "rev": "899cae189d4be10ba3cf83f93bd302104c0376af",
+      "source": "https://github.com/joshknnd1982/keymapProfiles"
     },
     {
       "about": "57 add-ons from NVDA's store, ready for Linda. Then run Add-ons for Linda from the menu, and choose the ones you want",
